@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Pankratov
+    given-names: Anatoly
+    orcid: https://orcid.org/0009-0001-2072-1599
+title: "Beyond-Substance"
+version: 1.0.0
+doi: 10.5281/zenodo.24121937
+date-released: 2026-12-03
+url: "https://github.com/a-pankratov/Beyond-Substance"
