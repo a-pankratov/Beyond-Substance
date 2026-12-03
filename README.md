@@ -75,7 +75,7 @@ If you refer to this theoretical framework, please cite:
   title  = {Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation},
   year   = {2026},
   note   = {Preprint / Manuscript under review},
-  url    = {https://orcid.org}
+  url    = {https://github.com/a-pankratov/beyond-substance}
 }
 ```
 
